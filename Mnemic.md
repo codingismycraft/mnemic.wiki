@@ -34,9 +34,14 @@ At this point if you access mnemic from the browser (using `localhost:12111`) th
 
 Since we stil do not have any `tracing runs` the screen is empty.
 
-# Profiling an application
+# Installing dolon
 
-To start using the profiler create the following python program:
+From your client machine you will need to installt the `dolon` which exposes the client functionality:
+
+`pip3 install dolon`
+
+# Profiling an application
+Assuming that `dolon` is installed to start using the profiler create the following python program:
 
 ```python
 """Mnemic hello_word program."""
