@@ -33,3 +33,9 @@ At this point if you access mnemic from the browser (using `localhost:12111`) th
 ![empty-mnemic](https://user-images.githubusercontent.com/67707281/120381452-6eb18780-c2f0-11eb-9f0f-14705da0174a.png)
 
 Since we stil do not have any `tracing runs` the screen is empty.
+
+# Profiling an application
+
+To start using the profiler create the following python application:
+
+
