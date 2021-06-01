@@ -94,4 +94,7 @@ if __name__ == '__main__':
 
 ```
 
+After running the above program for several minutes the screen that we will see when accessing the UI from the browser will be similar to the following:
+
+![hello-world-1](https://user-images.githubusercontent.com/67707281/120404061-84847400-c313-11eb-8c7b-9b6c629d4c67.png)
 
