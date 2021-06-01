@@ -28,3 +28,5 @@ will make mnemic available to the environment.
 
 The application to be profiled will be able to communitate with it using port `12013` while the browser front end will use port `12111`.
 
+At this point if you access mnemic from the browser (using `localhost:12111`) you should see the following:
+
