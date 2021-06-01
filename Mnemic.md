@@ -30,3 +30,4 @@ The application to be profiled will be able to communitate with it using port `1
 
 At this point if you access mnemic from the browser (using `localhost:12111`) you should see the following:
 
+![empty-mnemic](https://user-images.githubusercontent.com/67707281/120381452-6eb18780-c2f0-11eb-9f0f-14705da0174a.png)
