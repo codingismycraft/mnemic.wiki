@@ -28,6 +28,8 @@ will make mnemic available to the environment.
 
 The application to be profiled will be able to communitate with it using port `12013` while the browser front end will use port `12111`.
 
-At this point if you access mnemic from the browser (using `localhost:12111`) you should see the following:
+At this point if you access mnemic from the browser (using `localhost:12111`) the output will look as follows:
 
 ![empty-mnemic](https://user-images.githubusercontent.com/67707281/120381452-6eb18780-c2f0-11eb-9f0f-14705da0174a.png)
+
+Since we stil do not have any `tracing runs` the screen is empty.
