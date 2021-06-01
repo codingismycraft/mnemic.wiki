@@ -24,5 +24,7 @@ docker run  --name mnemic-back-end --add-host host.docker.internal:host-gateway 
 docker run --name mnemic-front-end -e POSTGRES_CONN_STR='postgresql://postgres:postgres123@172.17.0.1:15432/mnemic'  -e FRONT_END_PORT='12111' -p 12111:12111  -d jpazarzis/mnemic-front-end
 ```
 
+will make mnemic available to the environment.  
 
+The application to be profiled will be able to communitate with it using port `12013` while the browser front end will use port `12111`.
 
