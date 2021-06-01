@@ -41,7 +41,8 @@ From your client machine you will need to installt the `dolon` which exposes the
 `pip3 install dolon`
 
 # Profiling an application
-Assuming that `dolon` is installed to start using the profiler create the following python program:
+
+The following program uses the tracer monitoring its memory allocation, the active async tasks and the utilization of CPU in a percent basis:
 
 ```python
 """Mnemic hello_word program."""
