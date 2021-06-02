@@ -100,7 +100,7 @@ After running the above program for several minutes the screen that we will see 
 
 If we stop and restart the program then as we can see in the following picture we will see another key in the tree control under the same trace run name (hello-world in our example) which will acculate the new tracing info:
 
-![hello-world-2](https://user-images.githubusercontent.com/67707281/120404280-070d3380-c314-11eb-8220-7ef6fd675541.png)
+![hello-world-3](https://user-images.githubusercontent.com/67707281/120406727-88b39000-c319-11eb-93b7-875f1ee96f19.png)
 
 # Profiling functions
 
