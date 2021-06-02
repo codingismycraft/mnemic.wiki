@@ -127,6 +127,15 @@ async def profiling_function_name() {
 }
 ```
 
+The current example is using the following `predifined` profiler functions:
+
+```python
+        tc.mem_allocation,
+        tc.active_tasks,
+        tc.cpu_percent
+```
+
+which are implemented as part of the dolon.trace_client library; we can always pass our own custom profilers to fit the specific needs of the application we are profiling. 
 
 
 
