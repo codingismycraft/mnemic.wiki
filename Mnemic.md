@@ -102,9 +102,13 @@ If we stop and restart the program then as we can see in the following picture w
 
 ![hello-world-3](https://user-images.githubusercontent.com/67707281/120406727-88b39000-c319-11eb-93b7-875f1ee96f19.png)
 
-# Profiling functions
+# Profiling a global metric
 
-Any async corotoutine which does not expect any arguments in its signature can be used as a profiler.  Take a look in the following function call from the program above:
+Any async corotoutine which does not expect any arguments in its signature can be used as a profiler. 
+
+The term `global metric` applies to any generic metric like for example memory allocation or CPU usage and the `trace_client` library exposes several of them that can be of common use. 
+
+Take a look in the following function call from the program above:
 
 ```python
 await tc.start_tracer(
@@ -138,4 +142,31 @@ The current example is using the following `predifined` profiler functions:
 which are implemented as part of the dolon.trace_client library; we can always pass our own custom profilers to fit the specific needs of the application we are profiling. 
 
 The is no limatation in the number of profiling functions to use and each run can have a different set of them; the name of the profiling function will become the title of the corresponding plot that will be shown from the UI.
+
+# Profiling a specific function
+
+Some times we might need to profile a specific `callable` (sync or async) that is part of the application we are profiling.  This can be done by importing the `import dolon.profiler as profiler` library and decorating the callable with the `@profiler.profiler` decorator.
+
+In the example above if we replace:
+
+```python
+async def time_and_memory_consuming_func():
+    """Allocates some memory for some time!"""
+    _ = [i for i in range(10000)]
+    await asyncio.sleep(random.uniform(0.1, 3))
+```
+
+with 
+
+```python
+
+@profiler.profiler
+async def time_and_memory_consuming_func():
+    """Allocates some memory for some time!"""
+    _ = [i for i in range(10000)]
+    await asyncio.sleep(random.uniform(0.1, 3))
+```
+
+
+
 
