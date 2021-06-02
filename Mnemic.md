@@ -118,7 +118,14 @@ await tc.start_tracer(
     )
 ```
 
+All the parameters following the `port` are profiler functions complying to the following signature:
 
+
+```python
+async def profiling_function_name() {
+    return some_real_value
+}
+```
 
 
 
