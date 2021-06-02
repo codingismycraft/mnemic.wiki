@@ -137,5 +137,5 @@ The current example is using the following `predifined` profiler functions:
 
 which are implemented as part of the dolon.trace_client library; we can always pass our own custom profilers to fit the specific needs of the application we are profiling. 
 
-
+The is no limatation in the number of profiling functions to use and each run can have a different set of them; the name of the profiling function will become the title of the corresponding plot that will be shown from the UI.
 
