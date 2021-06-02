@@ -98,3 +98,10 @@ After running the above program for several minutes the screen that we will see 
 
 ![hello-world-1](https://user-images.githubusercontent.com/67707281/120404061-84847400-c313-11eb-8c7b-9b6c629d4c67.png)
 
+If we stop and restart the program then as we can see in the following picture we will see another key in the tree control under the same trace run name (hello-world in our example) which will acculate the new tracing info:
+
+![hello-world-2](https://user-images.githubusercontent.com/67707281/120404280-070d3380-c314-11eb-8220-7ef6fd675541.png)
+
+
+
+
