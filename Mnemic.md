@@ -167,7 +167,8 @@ async def time_and_memory_consuming_func():
     await asyncio.sleep(random.uniform(0.1, 3))
 ```
 
-We will see that ther following new plots are showing up in the UI:
+We will see that ther following new plots are showing up in the UI measuring the total number that the function was called,
+the number of active instances per time (assuming an async callable) and the average time for each call of the function.
 
 ![hello-world-4](https://user-images.githubusercontent.com/67707281/120407499-44c18a80-c31b-11eb-8a88-f7fb7b60d6c5.png)
 
