@@ -102,6 +102,24 @@ If we stop and restart the program then as we can see in the following picture w
 
 ![hello-world-2](https://user-images.githubusercontent.com/67707281/120404280-070d3380-c314-11eb-8220-7ef6fd675541.png)
 
+# Profiling functions
+
+Any async corotoutine which does not expect any arguments in its signature can be used as a profiler.  Take a look in the following function call from the program above:
+
+```python
+await tc.start_tracer(
+        tracer_name,
+        frequency,
+        host,
+        port,
+        tc.mem_allocation,
+        tc.active_tasks,
+        tc.cpu_percent
+    )
+```
+
+
+
 
 
 
